@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+    <body>
+        <header>
+            <nav>
+                <img src="img/logo-angkringan-pemuda.png" width="50" height="50">
+                <a href="index.html">Beranda</a>
+                <a href="menu.html">Menu</a>
+                <a href="kontak.html">Kontak</a>
+            </nav>
+        </header>
+
+    <main>
+        <section>
+            <h1>Kontak Kami</h1>
+            <p><b>Alamat:</b> Jl. Pemuda No. 10, Jakarta Timur</p>
+            <p><b>Email:</b> <a href="mailto:info@angkringanpemuda.com">info@angkringanpemuda.com</a></p>
+            <p><b>WhatsApp:</b> 0857-8200-7602</p>
+            <p><b>Jam Buka:</b> Senin - Sabtu (18.00 - 03.00 WIB)</p>
+        </section>
+
+        <section>
+            <h2>Kirim Pesan</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="nama">Nama Lengkap:</label><br>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama kamu" required>
+                </p>
+
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                </p>
+
+                <p>
+                    <label for="telepon">Nomor Telepon / WhatsApp:</label><br>
+                    <input type="tel" id="telepon" name="telepon" placeholder="0812-3456-7890" required>
+                </p>
+
+                <p>
+                    <label for="kategori">Kategori Pesan:</label><br>
+                    <select id="kategori" name="kategori" required>
+                        <option value="">Pilih Kategori</option>
+                        <option value="pesanan">Pemesanan Menu</option>
+                        <option value="pertanyaan">Pertanyaan Umum</option>
+                        <option value="saran">Kritik & Saran</option>
+                    </select>
+                </p>
+
+                <fieldset>
+                    <legend>Jenis Kelamin:</legend>
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for="male">Laki-laki</label><br>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Perempuan</label>
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Minat:</legend>
+                    <input type="checkbox" id="coffee" name="interest" value="coffee">
+                    <label for="coffee">Kopi</label><br>
+                    <input type="checkbox" id="tea" name="interest" value="tea">
+                    <label for="tea">Teh</label><br>
+                    <input type="checkbox" id="juice" name="interest" value="juice">
+                    <label for="juice">Jus</label><br>
+                    <input type="checkbox" id="satai" name="interest" value="satai">
+                    <label for="satai">Satai</label><br>
+                    <input type="checkbox" id="other" name="interest" value="lainnya">
+                    <label for="other">Lainnya</label>
+                </fieldset>
+
+                <p>
+                    <label for="negara">Negara:</label><br>
+                    <select id="negara" name="negara" required>
+                        <option value="">Pilih Negara</option>
+                        <option value="indonesia">Indonesia</option>
+                        <option value="malaysia">Malaysia</option>
+                        <option value="singapura">Singapura</option>
+                        <option value="thailand">Thailand</option>
+                        <option value="vietnam">Vietnam</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="pesan">Pesan atau Pesanan:</label><br>
+                    <textarea id="pesan" name="pesan" rows="4" cols="35" placeholder="Tulis pesan kamu di sini..." required></textarea>
+                </p>
+
+                <button type="submit">Kirim Pesan</button>
+                <button type="reset">Hapus Isian</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Lokasi Kami</h2>
+            <!-- <iframe src="https://www.google.com/maps/place/Erafone+Pisangan+Lama/@-6.210991,106.8785265,20z/data=!4m14!1m7!3m6!1s0x2e69f4ed14403213:0x2412a91a0f6a01c8!2sJakarta+State+University!8m2!3d-6.194259!4d106.8790439!16s%2Fm%2F0vb3q5g!3m5!1s0x2e69f572b03ed369:0xbeb8bbe63fb1538b!8m2!3d-6.2107722!4d106.8786388!16s%2Fg%2F11jz5kg4dp?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" width="450" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d106.87635407499015!3d-6.19474139379291!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f4ed14403213%3A0x2412a91a0f6a01c8!2sUniversitas%20Negeri%20Jakarta!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" width="450" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+    </main>
+
+        <footer>
+            <p>&copy; 2020 Angkringan Pemuda. All rights reserved.</p>
+            <p>Alamat: Jl. Pemuda No. 10, Jakarta Timur</p>
+            <p>Kunjungi kami di: <a href="https://www.google.com">www.angkringanpemuda.com</a></p>
+        </footer>
+    </body>
+</html>
