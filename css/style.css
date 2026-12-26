@@ -378,7 +378,7 @@ footer p {
 }
 
 
-@media (max-width: 500px) {
+@media (max-width: 480px) {
   nav {
     justify-content: center;
   }
